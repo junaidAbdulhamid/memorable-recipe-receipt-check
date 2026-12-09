@@ -1,0 +1,30 @@
+{
+  "current": {
+    "recipe": "fictional-store-restock",
+    "evidence_revision": "shelf-policy-spring",
+    "contract": {
+      "title": {"kind": "text", "unit": "none"},
+      "quantity": {"kind": "integer", "unit": "copies"}
+    }
+  },
+  "receipts": [
+    {
+      "id": "current-copies",
+      "recipe": "fictional-store-restock",
+      "evidence_revision": "shelf-policy-spring",
+      "contract": {"title": {"kind": "text", "unit": "none"}, "quantity": {"kind": "integer", "unit": "copies"}}
+    },
+    {
+      "id": "old-policy",
+      "recipe": "fictional-store-restock",
+      "evidence_revision": "shelf-policy-winter",
+      "contract": {"title": {"kind": "text", "unit": "none"}, "quantity": {"kind": "integer", "unit": "copies"}}
+    },
+    {
+      "id": "old-case-unit",
+      "recipe": "fictional-store-restock",
+      "evidence_revision": "shelf-policy-spring",
+      "contract": {"title": {"kind": "text", "unit": "none"}, "quantity": {"kind": "integer", "unit": "cases"}}
+    }
+  ]
+}
